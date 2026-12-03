@@ -1,0 +1,146 @@
+<resources>
+    <string name="app_name">مكاني</string>
+    <string name="brand_tagline">تصميم واستغلال المساحات بذكاء هندسي</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_projects">المشاريع</string>
+    <string name="nav_results">النتائج</string>
+    <string name="nav_account">حسابي</string>
+
+    <!-- Common Actions & Accessibility -->
+    <string name="action_back">العودة</string>
+    <string name="action_back_home">العودة إلى الرئيسية</string>
+    <string name="action_back_showcase">العودة إلى فاترينة العرض</string>
+    <string name="action_bookmark_save">حفظ التصميم</string>
+    <string name="action_bookmark_saved">تم حفظ التصميم في مشاريعك</string>
+    <string name="action_bookmark_removed">تمت إزالة التصميم من المحفوظات</string>
+    <string name="action_share_report">مشاركة التقرير</string>
+
+    <!-- Home Screen -->
+    <string name="home_greeting">مرحباً بك في مكاني</string>
+    <string name="home_subtitle">حوّل مساحتك الحالية إلى فاترينة عرض تجارية متكاملة</string>
+    <string name="home_active_space_badge">المشروع النشط</string>
+    <string name="home_active_space_title">واجهة المعرض التجاري — الدور الأرضي</string>
+    <string name="home_active_space_metrics">14.7 م² • كفاءة 88% • ملاءمة 96%</string>
+    <string name="home_open_best_report">عرض التقرير الهندسي الكامل</string>
+    <string name="home_customize_items">تخصيص بالمنتجات والأثاث</string>
+    <string name="home_proposals_section">التصورات المقترحة للمكان</string>
+    <string name="home_quick_tools_section">أدوات التصميم السريعة</string>
+    <string name="home_tool_indoor">فاترينة داخلية</string>
+    <string name="home_tool_outdoor">فاترينة خارجية</string>
+    <string name="home_tool_upload">رفع القطع</string>
+    <string name="home_tool_report">تقرير التوصية</string>
+
+    <!-- Space Report Screen -->
+    <string name="report_title">تقرير أفضل مقترح للمكان</string>
+    <string name="report_subtitle">ملخص التحليل والمقارنة الهندسية</string>
+    <string name="report_top_badge">التوصية الأعلى تقييماً</string>
+    <string name="report_hero_title">فاترينة عرض تجارية مدمجة</string>
+    <string name="report_hero_desc">الأنسب لطبيعة الإضاءة الطبيعية ومساحة الواجهة، حيث يحقق أعلى استغلال فعلي للمتر المربع مع سهولة حركة الزوار.</string>
+    <string name="report_metric_area_label">المساحة</string>
+    <string name="report_metric_efficiency_label">كفاءة الاستغلال</string>
+    <string name="report_metric_units_label">وحدات العرض</string>
+    <string name="report_comparison_heading">مقارنة المقترحات المتاحة</string>
+    <string name="report_options_count">%1$d خيارات</string>
+    <string name="report_steps_heading">خطوات التنفيذ الموصى بها</string>
+
+    <!-- Showcase Result Screen (Indoor) -->
+    <string name="showcase_title">فاترينة العرض المقترحة</string>
+    <string name="showcase_subtitle">استغلال تجاري للمكان</string>
+    <string name="showcase_preview_heading">تصور فاترينة العرض</string>
+    <string name="showcase_match_label">ملاءمة</string>
+    <string name="showcase_badge_after">بعد التحويل</string>
+    <string name="showcase_badge_before">المكان الحالي</string>
+    <string name="showcase_toggle_after">فاترينة العرض</string>
+    <string name="showcase_toggle_before">المكان الحالي</string>
+    <string name="showcase_zones_heading">توزيع مناطق العرض المقترح</string>
+    <string name="showcase_btn_customize">تخصيص بمنتجاتك وأثاثك</string>
+    <string name="showcase_btn_regenerate">توليد تصميم فاترينة بديل</string>
+    <string name="showcase_regenerated_msg">تم توليد توزيع بديل لفاترينة العرض</string>
+
+    <!-- Outdoor Showcase Screen -->
+    <string name="outdoor_title">فاترينة العرض الخارجية</string>
+    <string name="outdoor_subtitle">واجهة شارع وجذب بصري</string>
+    <string name="outdoor_preview_heading">تصور الواجهة الخارجية</string>
+    <string name="outdoor_attraction_label">جذب بصري</string>
+    <string name="outdoor_badge_after">الفاترينة الخارجية</string>
+    <string name="outdoor_badge_before">الواجهة الحالية</string>
+    <string name="outdoor_toggle_after">بعد التحويل</string>
+    <string name="outdoor_toggle_before">الواجهة الحالية</string>
+    <string name="outdoor_specs_heading">مواصفات الفاترينة الخارجية</string>
+    <string name="outdoor_btn_report">عرض تقرير أفضل مقترح للمكان</string>
+    <string name="outdoor_btn_customize">تخصيص بالمنتجات والأثاث</string>
+
+    <!-- Upload Items Screen -->
+    <string name="upload_title">المنتجات والأثاث المتوفر</string>
+    <string name="upload_subtitle">ارفع صور القطع لدمجها في المكان</string>
+    <string name="upload_count_format">%1$d عناصر</string>
+    <string name="upload_tab_products">المنتجات للعرض</string>
+    <string name="upload_tab_furniture">الأثاث المتوفر</string>
+    <string name="upload_dropzone_heading">إضافة صورة جديدة</string>
+    <string name="upload_dropzone_title">ارفع صورة المنتج أو قطعة الأثاث</string>
+    <string name="upload_dropzone_desc">يدعم التصوير المباشر أو اختيار صور متعددة من المعرض لتوزيعها داخل فاترينة العرض.</string>
+    <string name="upload_btn_gallery">اختر من المعرض</string>
+    <string name="upload_btn_camera">تصوير</string>
+    <string name="upload_list_heading">القطع المرفوعة</string>
+    <string name="upload_list_sub">محددة للدمج</string>
+    <string name="upload_category_furniture">أثاث متوفر</string>
+    <string name="upload_category_product">منتج للعرض</string>
+    <string name="upload_category_recent">مضاف حديثاً</string>
+    <string name="upload_remove_cd">إزالة %1$s</string>
+    <string name="upload_btn_generate">توليد فاترينة العرض بهذه القطع</string>
+    <string name="upload_empty_title">لا توجد قطع مرفوعة حالياً</string>
+    <string name="upload_empty_desc">اختر صوراً من المعرض أو التقط صورة جديدة لدمجها في فاترينة العرض.</string>
+    <string name="upload_camera_permission_denied">يرجى السماح بصلاحية الكاميرا لتصوير المنتجات والأثاث.</string>
+
+    <!-- Projects Screen -->
+    <string name="projects_title">المشاريع والتصاميم</string>
+    <string name="projects_subtitle">سجل المساحات المحفوظة والمقترحة</string>
+    <string name="projects_filter_all">الكل</string>
+    <string name="projects_filter_saved">المحفوظة</string>
+    <string name="projects_empty_saved">لا توجد تصاميم محفوظة بعد. اضغط على أيقونة الحفظ في أي فاترينة لإضافتها هنا.</string>
+
+    <!-- Account Screen -->
+    <string name="account_title">حسابي والإعدادات</string>
+    <string name="account_subtitle">تفضيلات العرض والوحدات الهندسية</string>
+    <string name="account_dark_mode">الوضع الداكن</string>
+    <string name="account_dark_mode_desc">تفعيل مظهر مكاني الليلي المريح للعين</string>
+    <string name="account_units">وحدة القياس الافتراضية</string>
+    <string name="account_stats_saved">تصاميم محفوظة</string>
+    <string name="account_stats_items">قطع مرفوعة</string>
+    <string name="account_stats_proposals">مقترحات جاهزة</string>
+
+    <!-- Space Photo Capture & Upload -->
+    <string name="space_capture_heading">صورة المكان الحالي</string>
+    <string name="space_capture_title">صوّر مكانك أو حمّل صورة من الموبيل</string>
+    <string name="space_capture_desc">التقط صورة جديدة للمساحة بالكاميرا أو اخترها من معرض هاتفك لمعاينتها قبل وبعد التحويل.</string>
+    <string name="space_capture_camera_btn">تصوير المكان</string>
+    <string name="space_capture_gallery_btn">من الموبيل</string>
+    <string name="space_capture_indoor_tab">مساحة داخلية</string>
+    <string name="space_capture_outdoor_tab">واجهة خارجية</string>
+    <string name="space_capture_custom_badge">صورة مخصصة للمكان</string>
+    <string name="space_capture_default_badge">نموذج افتراضي</string>
+    <string name="space_capture_reset">استعادة الافتراضي</string>
+    <string name="space_capture_preview_btn">معاينة الفاترينة</string>
+    <string name="space_capture_updated_msg">تم تحديث صورة المكان بنجاح</string>
+    <string name="space_capture_reset_msg">تمت استعادة صورة المكان الافتراضية</string>
+
+    <!-- Gemini AI Integration -->
+    <string name="ai_analyze_space_btn">تحليل المكان بـ Gemini</string>
+    <string name="ai_refresh_report_btn">تحديث التحليل بـ Gemini</string>
+    <string name="ai_analyzing_space">جارٍ تحليل المساحة وتوزيع المناطق عبر Gemini...</string>
+    <string name="ai_streaming_structure">جارٍ صياغة التوصيات والأبعاد الهندسية...</string>
+    <string name="ai_analysis_success">تم تحديث التقرير والمناطق بتحليل Gemini</string>
+    <string name="ai_retry_btn">إعادة المحاولة</string>
+    <string name="ai_dismiss_btn">إغلاق</string>
+    <string name="ai_advisor_open_btn">اسأل مستشار مكاني الذكي</string>
+    <string name="ai_advisor_title">مستشار مكاني الهندسي</string>
+    <string name="ai_advisor_subtitle">مدعوم بـ Gemini لتحليل المساحة والإضاءة</string>
+    <string name="ai_advisor_welcome">اسألني عن توزيع الرفوف، درجات الإضاءة، مسارات الزوار، أو استغلال الزوايا في مساحتك.</string>
+    <string name="ai_advisor_input_hint">اكتب سؤالك عن تصميم المساحة...</string>
+    <string name="ai_advisor_send_cd">إرسال السؤال</string>
+    <string name="ai_advisor_chip_lighting">ما أفضل إضاءة للواجهة؟</string>
+    <string name="ai_advisor_chip_layout">كيف أستغل الزوايا الضيقة؟</string>
+    <string name="ai_advisor_chip_budget">أفكار تنفيذ اقتصادية وسريعة</string>
+</resources>

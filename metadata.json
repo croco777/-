@@ -1,0 +1,6 @@
+{
+  "name": "مكاني",
+  "description": "تطبيق مكاني لتصميم واستغلال المساحات وتحويلها إلى فاترينات عرض تجارية متكاملة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
